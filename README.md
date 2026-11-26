@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 Education: BCS student at ABES Engineering College (2024–2028)<br>🔭 Currently working on: HRGenius and frontend projects<br>👯 Looking to collaborate on: Open-source projects and hackathons<br>🌱 Currently learning: Java, Spring Boot and full-stack development<br>💬 Ask me about: React, frontend development and UI/UX<br>⚡ Fun fact: I enjoy making interfaces as pretty as they are functional!
+🎓 Education: BTech student at ABES Engineering College (2024–2028)<br>🔭 Currently working on: HRGenius and frontend projects<br>👯 Looking to collaborate on: Open-source projects and hackathons<br>🌱 Currently learning: Java, Spring Boot and full-stack development<br>💬 Ask me about: React, frontend development and UI/UX<br>⚡ Fun fact: I enjoy making interfaces as pretty as they are functional!
 
 
 ## 🌐 Socials:
